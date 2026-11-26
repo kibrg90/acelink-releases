@@ -11,17 +11,18 @@ can play with one click.
 
 ## 📥 Download
 
-Grab the latest APK from the [**Releases**](https://github.com/kibrg90/acelink-releases/releases/latest) page.
+Grab the latest APK from the [**featured release**](https://github.com/kibrg90/releases/releases/latest).
 
-Direct link to the current build:
-**[acelink-v0.1.0.apk](https://github.com/kibrg90/acelink-releases/releases/download/v0.1.0/acelink-v0.1.0.apk)**
+Current build: **AceLink 0.2.8**
+
+**[Download acelink-10.apk](https://github.com/kibrg90/releases/releases/download/acelink-v0.2.8/acelink-10.apk)**
 
 ## 💿 Install (sideload)
 
 AceLink is distributed as a sideloadable APK (it is **not** on the Google Play Store).
 
 ```bash
-adb install -r acelink-v0.1.0.apk
+adb install -r acelink-10.apk
 ```
 
 - **Application id:** `com.acelink.app`
